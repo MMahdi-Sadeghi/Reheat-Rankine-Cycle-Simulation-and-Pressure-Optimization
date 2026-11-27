@@ -1,0 +1,1340 @@
+************************************************************************************
+
+				INPUT SUMMARY
+
+************************************************************************************
+
+
+------------------------------------------------------------------------------------
+FLUID PACKAGE: Basis-1(ASME Steam)
+------------------------------------------------------------------------------------
+
+Property Package Type: AsmeSteamPkg
+Component List - 1: H2O /
+
+------------------------------------------------------------------------------------
+FLOWSHEET: Main
+------------------------------------------------------------------------------------
+
+
+Fluid Package: Basis-1
+
+UNIT OPERATION: E-100 (Heater)
+   Feed Stream = 6
+   Product Stream = 1
+   Energy Stream = q1
+   StepType = Equal Enthalpy
+
+
+UNIT OPERATION: E-101 (Heater)
+   Feed Stream = 2
+   Product Stream = 3
+   Energy Stream = q2
+   StepType = Equal Enthalpy
+
+
+UNIT OPERATION: K-100 (Expander)
+   Feed Stream = 3
+   Product Stream = 4
+   Energy Stream = wt2
+   AdiabaticEfficiency = 100
+   IsWetGasCompressor = False
+   IsGFMassBasis = True
+   UseModifiedDynInterpolation = True
+   CurveCollectionName = CC-0
+   SelectedCurveCollection = True
+   NumberOfCurves = 0
+   NumberOfCurves = 0
+   NumberOfCurves = 0
+   PerfType = 65
+   FlowType = 65
+   RGB = 0,0,0
+   PerfType = 65
+   FlowType = 65
+   RGB = 0,0,0
+   EffCurveType = 0
+   NumberOfCurves = 0
+   NumberSurgeCurves = 0
+   NumberStonewallCurves = 0
+
+
+UNIT OPERATION: K-101 (Expander)
+   Feed Stream = 1
+   Product Stream = 2
+   Energy Stream = wt1
+   AdiabaticEfficiency = 100
+   IsWetGasCompressor = False
+   IsGFMassBasis = True
+   UseModifiedDynInterpolation = True
+   CurveCollectionName = CC-0
+   SelectedCurveCollection = True
+   NumberOfCurves = 0
+   NumberOfCurves = 0
+   NumberOfCurves = 0
+   PerfType = 65
+   FlowType = 65
+   RGB = 0,0,0
+   PerfType = 65
+   FlowType = 65
+   RGB = 0,0,0
+   EffCurveType = 0
+   NumberOfCurves = 0
+   NumberSurgeCurves = 0
+   NumberStonewallCurves = 0
+
+
+UNIT OPERATION: E-102 (Cooler)
+   Feed Stream = 4
+   Product Stream = 5
+   Energy Stream = Q-103
+   StepType = Equal Enthalpy
+
+
+UNIT OPERATION: P-100 (Pump)
+   Feed Stream = 5
+   Product Stream = 6
+   Energy Stream = wp
+   AdiabaticEfficiency = 100 %
+   CurveCollectionName = CC-0
+   SelectedCurveCollection = True
+   UseMultiphasePump = False
+   PlotAllCollections = False
+   MalfunctionType = 17
+   Active = 0
+   variable1 = 100
+   MalfunctionType = 18
+   Active = 0
+   MalfunctionType = 19
+   Active = 0
+   NPSHRequiredAP = Turton Method
+   UnitsforSuctionSpecificSpeed = SI
+   UseNewCurveInterpolation = False
+
+
+STREAM: q1 (Energy Stream)
+
+
+STREAM: 1 (Material Stream)
+   Temperature = 600 F
+   Pressure = 600 psia
+   Mass Flow = 1 lb/hr
+   Composition Basis (In Mole Fractions ):H2O = 1/  
+
+
+STREAM: 6 (Material Stream)
+   Pressure = 600 psia
+
+
+STREAM: 2 (Material Stream)
+   Pressure = 200 psia
+
+
+STREAM: 3 (Material Stream)
+   Temperature = 600 F
+
+
+STREAM: 4 (Material Stream)
+   Pressure = 10 psia
+
+
+STREAM: q2 (Energy Stream)
+
+
+STREAM: wt2 (Energy Stream)
+
+
+STREAM: Q-103 (Energy Stream)
+
+
+STREAM: 5 (Material Stream)
+   Vapour Fraction = 0
+   Pressure = 10 psia
+
+
+STREAM: wt1 (Energy Stream)
+
+
+STREAM: wp (Energy Stream)
+
+
+UNIT OPERATION: SET-1 (Set)
+   Target Object = 3
+   Source Object = 2
+   Target Variable = Pressure
+
+
+UNIT OPERATION: SPRDSHT-1 (Spreadsheet)
+Label = A1 / ValueofCell = 102.578918 / UnitType = HeatFlow /    
+Label = A2 / ValueofCell = 251.500682 / UnitType = HeatFlow /    
+Label = A3 / ValueofCell = 1.81204053 / UnitType = HeatFlow /    
+Label = A4 / ValueofCell = 1127.57016 / UnitType = HeatFlow /    
+Label = A5 / ValueofCell = 134.866423 / UnitType = HeatFlow /    
+Label = B1 / Text = =(A1+A2-A3)/(A4+A5) /    
+   UnitSet = Safety EN
+
+
+
+
+################################################################################
+
+				OUTPUT SUMMARY
+
+################################################################################
+
+
+              Company Name Not Available Case Name: HW(2)-Bonus-403103808.hsc     
+              Bedford, MA                                                
+              USA               Unit Set: NewUser1                       
+                                                                         
+                                Date/Time: Fri Nov 27 19:05:59 2026      
+-------------------------------------------------------------------------------
+Basis-1 (Fluid Package): Component List
+-------------------------------------------------------------------------------
+Fluid Package: Basis-1                                                   
+                                                                         
+                                                                         
+COMPONENT LIST                                                           
+                                                                         
+Component List - 1 [HYSYS Databanks]                                     
+                                                                         
+COMPONENT        TYPE   MOLECULAR BOILING PT IDEAL LIQ       CRITICAL    
+                        WEIGHT     (F)        DENSITY (lb/ft3)  TEMP (F) 
+H2O              Pure   18.02     212.0      62.30           705.5       
+(Continued..) Component List - 1 [HYSYS Databanks]                       
+                                                                         
+COMPONENT          CRITICAL PRES  CRITICAL VOL ACENTRICITY  HEAT OF FORM 
+                    (psia)         (ft3/lbmole)               (Btu/lbmole) 
+H2O                3208           0.9147       0.3440       -1.040e+005  
+
+
+-------------------------------------------------------------------------------
+Case (Simulation Case): Mass and Energy Balance, Utility Balance, Process CO2 Emissions
+-------------------------------------------------------------------------------
+Simulation Case: Case                                                    
+                                                                         
+                                                                         
+OVERALL MASS BALANCE                                                     
+                                                                         
+In Stream      Count Mass Flow      Out Stream      Count Mass Flow       
+                                                                         
+Total In MassFlow  ---              Total Out MassFlow  ---              
+Mass Imbalance  ---                 Rel Mass Imbalance Pct (%) ---       
+OVERALL ENERGY BALANCE                                                   
+                                                                         
+InStream       Count Energy Flow     OutStream      Count Energy Flow     
+                     (Btu/hr)                            (Btu/hr)        
+q1             Yes  1.128e+03       wt2            Yes  2.515e+02        
+q2             Yes  1.349e+02       wt1            Yes  1.026e+02        
+wp             Yes  1.812e+00       Q-103          Yes  9.102e+02        
+Total In EnergyFlow (Btu/hr) 1264   Total Out EnergyFlow (Btu/hr) 1264   
+Energy Imbalance (Btu/hr) 1.136e-011 Rel Energy Imbalance Pct (%) 0.00   
+OVERALL UTILITY BALANCE                                                  
+                                                                         
+Utility Name         Usage Info  Energy Flow     Mass Flow     Cost      
+                                                                         
+Hot Utility Summary                Cold Utility Summary                  
+                                                                         
+Utility Flow ---                   Utility Flow ---                      
+Utility Cost ---                   Utility Cost ---                      
+Carbon Emiss. ---                  Carbon Emiss. ---                     
+Carbon Fees ---                    Carbon Fees ---                       
+PROCESS CO2 EMISSIONS                                                    
+                                                                         
+Inlet Stream         Count IFPP (1995)    IFPP (2007)    EPA (2009)      
+                                                                         
+Total from Inlets          ---            ---            ---             
+Total Carbon Fees          ---            ---            ---             
+ from Inlets (Cost/hr)                                                    
+Outlet Stream        Count IFPP (1995)    IFPP (2007)    EPA (2009)      
+                                                                         
+Total from Outlets         ---            ---            ---             
+Total Carbon Fees          ---            ---            ---             
+ from Outlets (Cost/hr)                                                    
+
+
+-------------------------------------------------------------------------------
+All Material Streams (Case (Main)+ Templates): Conditions, Composition, K Value, Acid Gas Performance, Package Properties, Attachments
+-------------------------------------------------------------------------------
+Material Stream: 1                                Fluid Package: Basis-1 
+                                                                         
+                                                  Property Package: ASME Steam 
+CONDITIONS                                                               
+                                                                         
+                            OVERALL    VAPOUR PH.                        
+Vapour / Phase Fraction     1.0000     1.0000                            
+Temperature: (F)            600.0      600.0                             
+Pressure: (psia)            600.0      600.0                             
+Molar Flow (lbmole/hr)      5.551e-002 5.551e-002                        
+Mass Flow (lb/hr)           1.000      1.000                             
+Std Ideal Liq VolFlow (USGPM) 2.001e-003 2.001e-003                       
+Molar Enthalpy (Btu/lbmole) -1.001e+05 -1.001e+05                        
+Molar Entropy (Btu/lbmole-F) 2.762e+01  2.762e+01                        
+Heat Flow (Btu/hr)          -5.556e+03 -5.556e+03                        
+Liq VolFlow @Std Cond (USGPM) 1.999e-003 1.999e-003                       
+COMPOSITION                                                              
+                                                                         
+Overall Phase                                            Vapour Fraction 1.0000 
+                                                                         
+COMPONENTS MOLE FLOW MOLE FRAC MASS FLOW MASS FRAC LIQVOL FLOW LIQVOL FRAC 
+           (lbmole/hr)            (lb/hr)             (USGPM)            
+H2O       5.551e-002 1.0000    1.000     1.0000    2.001e-003 1.0000     
+Total     5.551e-002 1.0000    1.000     1.0000    2.001e-003 1.0000     
+Vapour Phase                                             Phase Fraction 1.000 
+                                                                         
+COMPONENTS MOLE FLOW MOLE FRAC MASS FLOW MASS FRAC LIQVOL FLOW LIQVOL FRAC 
+           (lbmole/hr)            (lb/hr)             (USGPM)            
+H2O       5.551e-002 1.0000    1.000     1.0000    2.001e-003 1.0000     
+Total     5.551e-002 1.0000    1.000     1.0000    2.001e-003 1.0000     
+K VALUE                                                                  
+                                                                         
+COMPONENTS             MIXED           LIGHT           HEAVY             
+H2O                    ---             ---             ---               
+UNIT OPERATIONS                                                          
+                                                                         
+FEED TO                 PRODUCT FROM            LOGICAL CONNECTION       
+Expander: K-101         Heater: E-100                                    
+UTILITIES                                                                
+                                                                         
+( No utilities reference this stream )                                   
+PROCESS UTILITY                                                          
+                                                                         
+                                                                         
+
+
+Material Stream: 6                                Fluid Package: Basis-1 
+                                                                         
+                                                  Property Package: ASME Steam 
+CONDITIONS                                                               
+                                                                         
+                            OVERALL    AQUEOUS PH.                       
+Vapour / Phase Fraction     0.0000     1.0000                            
+Temperature: (F)            193.7      193.7                             
+Pressure: (psia)            600.0      600.0                             
+Molar Flow (lbmole/hr)      5.551e-002 5.551e-002                        
+Mass Flow (lb/hr)           1.000      1.000                             
+Std Ideal Liq VolFlow (USGPM) 2.001e-003 2.001e-003                       
+Molar Enthalpy (Btu/lbmole) -1.204e+05 -1.204e+05                        
+Molar Entropy (Btu/lbmole-F) 5.111e+00  5.111e+00                        
+Heat Flow (Btu/hr)          -6.684e+03 -6.684e+03                        
+Liq VolFlow @Std Cond (USGPM) 1.999e-003 1.999e-003                       
+COMPOSITION                                                              
+                                                                         
+Overall Phase                                            Vapour Fraction 0.0000 
+                                                                         
+COMPONENTS MOLE FLOW MOLE FRAC MASS FLOW MASS FRAC LIQVOL FLOW LIQVOL FRAC 
+           (lbmole/hr)            (lb/hr)             (USGPM)            
+H2O       5.551e-002 1.0000    1.000     1.0000    2.001e-003 1.0000     
+Total     5.551e-002 1.0000    1.000     1.0000    2.001e-003 1.0000     
+Aqueous Phase                                            Phase Fraction 1.000 
+                                                                         
+COMPONENTS MOLE FLOW MOLE FRAC MASS FLOW MASS FRAC LIQVOL FLOW LIQVOL FRAC 
+           (lbmole/hr)            (lb/hr)             (USGPM)            
+H2O       5.551e-002 1.0000    1.000     1.0000    2.001e-003 1.0000     
+Total     5.551e-002 1.0000    1.000     1.0000    2.001e-003 1.0000     
+K VALUE                                                                  
+                                                                         
+COMPONENTS             MIXED           LIGHT           HEAVY             
+H2O                    0.0000          ---             0.0000            
+UNIT OPERATIONS                                                          
+                                                                         
+FEED TO                 PRODUCT FROM            LOGICAL CONNECTION       
+Heater: E-100           Pump: P-100                                      
+UTILITIES                                                                
+                                                                         
+( No utilities reference this stream )                                   
+PROCESS UTILITY                                                          
+                                                                         
+                                                                         
+
+
+Material Stream: 2                                Fluid Package: Basis-1 
+                                                                         
+                                                  Property Package: ASME Steam 
+CONDITIONS                                                               
+                                                                         
+                            OVERALL    VAPOUR PH. AQUEOUS PH.            
+Vapour / Phase Fraction     0.9875     0.9875     0.0125                 
+Temperature: (F)            381.8      381.8      381.8                  
+Pressure: (psia)            200.0      200.0      200.0                  
+Molar Flow (lbmole/hr)      5.551e-002 5.481e-002 6.948e-004             
+Mass Flow (lb/hr)           1.000      0.9875     1.252e-002             
+Std Ideal Liq VolFlow (USGPM) 2.001e-003 1.976e-003 2.505e-005            
+Molar Enthalpy (Btu/lbmole) -1.019e+05 -1.018e+05 -1.169e+05             
+Molar Entropy (Btu/lbmole-F) 2.762e+01  2.785e+01  9.800e+00             
+Heat Flow (Btu/hr)          -5.659e+03 -5.577e+03 -8.125e+01             
+Liq VolFlow @Std Cond (USGPM) 1.999e-003 1.974e-003 2.502e-005            
+COMPOSITION                                                              
+                                                                         
+Overall Phase                                            Vapour Fraction 0.9875 
+                                                                         
+COMPONENTS MOLE FLOW MOLE FRAC MASS FLOW MASS FRAC LIQVOL FLOW LIQVOL FRAC 
+           (lbmole/hr)            (lb/hr)             (USGPM)            
+H2O       5.551e-002 1.0000    1.000     1.0000    2.001e-003 1.0000     
+Total     5.551e-002 1.0000    1.000     1.0000    2.001e-003 1.0000     
+Vapour Phase                                             Phase Fraction 0.9875 
+                                                                         
+COMPONENTS MOLE FLOW MOLE FRAC MASS FLOW MASS FRAC LIQVOL FLOW LIQVOL FRAC 
+           (lbmole/hr)            (lb/hr)             (USGPM)            
+H2O       5.481e-002 1.0000    0.9875    1.0000    1.976e-003 1.0000     
+Total     5.481e-002 1.0000    0.9875    1.0000    1.976e-003 1.0000     
+Aqueous Phase                                            Phase Fraction 1.252e-002 
+                                                                         
+COMPONENTS MOLE FLOW MOLE FRAC MASS FLOW MASS FRAC LIQVOL FLOW LIQVOL FRAC 
+           (lbmole/hr)            (lb/hr)             (USGPM)            
+H2O       6.948e-004 1.0000    1.252e-002 1.0000    2.505e-005 1.0000    
+Total     6.948e-004 1.0000    1.252e-002 1.0000    2.505e-005 1.0000    
+K VALUE                                                                  
+                                                                         
+COMPONENTS             MIXED           LIGHT           HEAVY             
+H2O                    1.000           ---             1.000             
+UNIT OPERATIONS                                                          
+                                                                         
+FEED TO                 PRODUCT FROM            LOGICAL CONNECTION       
+Heater: E-101           Expander: K-101         Set: SET-1               
+UTILITIES                                                                
+                                                                         
+( No utilities reference this stream )                                   
+PROCESS UTILITY                                                          
+                                                                         
+                                                                         
+
+
+Material Stream: 3                                Fluid Package: Basis-1 
+                                                                         
+                                                  Property Package: ASME Steam 
+CONDITIONS                                                               
+                                                                         
+                            OVERALL    VAPOUR PH.                        
+Vapour / Phase Fraction     1.0000     1.0000                            
+Temperature: (F)            600.0      600.0                             
+Pressure: (psia)            200.0      200.0                             
+Molar Flow (lbmole/hr)      5.551e-002 5.551e-002                        
+Mass Flow (lb/hr)           1.000      1.000                             
+Std Ideal Liq VolFlow (USGPM) 2.001e-003 2.001e-003                       
+Molar Enthalpy (Btu/lbmole) -9.951e+04 -9.951e+04                        
+Molar Entropy (Btu/lbmole-F) 3.023e+01  3.023e+01                        
+Heat Flow (Btu/hr)          -5.524e+03 -5.524e+03                        
+Liq VolFlow @Std Cond (USGPM) 1.999e-003 1.999e-003                       
+COMPOSITION                                                              
+                                                                         
+Overall Phase                                            Vapour Fraction 1.0000 
+                                                                         
+COMPONENTS MOLE FLOW MOLE FRAC MASS FLOW MASS FRAC LIQVOL FLOW LIQVOL FRAC 
+           (lbmole/hr)            (lb/hr)             (USGPM)            
+H2O       5.551e-002 1.0000    1.000     1.0000    2.001e-003 1.0000     
+Total     5.551e-002 1.0000    1.000     1.0000    2.001e-003 1.0000     
+Vapour Phase                                             Phase Fraction 1.000 
+                                                                         
+COMPONENTS MOLE FLOW MOLE FRAC MASS FLOW MASS FRAC LIQVOL FLOW LIQVOL FRAC 
+           (lbmole/hr)            (lb/hr)             (USGPM)            
+H2O       5.551e-002 1.0000    1.000     1.0000    2.001e-003 1.0000     
+Total     5.551e-002 1.0000    1.000     1.0000    2.001e-003 1.0000     
+K VALUE                                                                  
+                                                                         
+COMPONENTS             MIXED           LIGHT           HEAVY             
+H2O                    ---             ---             ---               
+UNIT OPERATIONS                                                          
+                                                                         
+FEED TO                 PRODUCT FROM            LOGICAL CONNECTION       
+Expander: K-100         Heater: E-101           Set: SET-1               
+UTILITIES                                                                
+                                                                         
+( No utilities reference this stream )                                   
+PROCESS UTILITY                                                          
+                                                                         
+                                                                         
+
+
+Material Stream: 4                                Fluid Package: Basis-1 
+                                                                         
+                                                  Property Package: ASME Steam 
+CONDITIONS                                                               
+                                                                         
+                            OVERALL    VAPOUR PH. AQUEOUS PH.            
+Vapour / Phase Fraction     0.9265     0.9265     0.0735                 
+Temperature: (F)            193.2      193.2      193.2                  
+Pressure: (psia)            10.00      10.00      10.00                  
+Molar Flow (lbmole/hr)      5.551e-002 5.143e-002 4.079e-003             
+Mass Flow (lb/hr)           1.000      0.9265     7.348e-002             
+Std Ideal Liq VolFlow (USGPM) 2.001e-003 1.854e-003 1.471e-004            
+Molar Enthalpy (Btu/lbmole) -1.040e+05 -1.027e+05 -1.204e+05             
+Molar Entropy (Btu/lbmole-F) 3.023e+01  3.222e+01  5.111e+00             
+Heat Flow (Btu/hr)          -5.775e+03 -5.284e+03 -4.913e+02             
+Liq VolFlow @Std Cond (USGPM) 1.999e-003 1.852e-003 1.469e-004            
+COMPOSITION                                                              
+                                                                         
+Overall Phase                                            Vapour Fraction 0.9265 
+                                                                         
+COMPONENTS MOLE FLOW MOLE FRAC MASS FLOW MASS FRAC LIQVOL FLOW LIQVOL FRAC 
+           (lbmole/hr)            (lb/hr)             (USGPM)            
+H2O       5.551e-002 1.0000    1.000     1.0000    2.001e-003 1.0000     
+Total     5.551e-002 1.0000    1.000     1.0000    2.001e-003 1.0000     
+Vapour Phase                                             Phase Fraction 0.9265 
+                                                                         
+COMPONENTS MOLE FLOW MOLE FRAC MASS FLOW MASS FRAC LIQVOL FLOW LIQVOL FRAC 
+           (lbmole/hr)            (lb/hr)             (USGPM)            
+H2O       5.143e-002 1.0000    0.9265    1.0000    1.854e-003 1.0000     
+Total     5.143e-002 1.0000    0.9265    1.0000    1.854e-003 1.0000     
+Aqueous Phase                                            Phase Fraction 7.348e-002 
+                                                                         
+COMPONENTS MOLE FLOW MOLE FRAC MASS FLOW MASS FRAC LIQVOL FLOW LIQVOL FRAC 
+           (lbmole/hr)            (lb/hr)             (USGPM)            
+H2O       4.079e-003 1.0000    7.348e-002 1.0000    1.471e-004 1.0000    
+Total     4.079e-003 1.0000    7.348e-002 1.0000    1.471e-004 1.0000    
+K VALUE                                                                  
+                                                                         
+COMPONENTS             MIXED           LIGHT           HEAVY             
+H2O                    1.000           ---             1.000             
+UNIT OPERATIONS                                                          
+                                                                         
+FEED TO                 PRODUCT FROM            LOGICAL CONNECTION       
+Cooler: E-102           Expander: K-100                                  
+UTILITIES                                                                
+                                                                         
+( No utilities reference this stream )                                   
+PROCESS UTILITY                                                          
+                                                                         
+                                                                         
+
+
+Material Stream: 5                                Fluid Package: Basis-1 
+                                                                         
+                                                  Property Package: ASME Steam 
+CONDITIONS                                                               
+                                                                         
+                            OVERALL    AQUEOUS PH. VAPOUR PH.            
+Vapour / Phase Fraction     0.0000     1.0000     0.0000                 
+Temperature: (F)            193.2      193.2      193.2                  
+Pressure: (psia)            10.00      10.00      10.00                  
+Molar Flow (lbmole/hr)      5.551e-002 5.551e-002 0.0000                 
+Mass Flow (lb/hr)           1.000      1.000      0.0000                 
+Std Ideal Liq VolFlow (USGPM) 2.001e-003 2.001e-003 0.0000                
+Molar Enthalpy (Btu/lbmole) -1.204e+05 -1.204e+05 -1.027e+05             
+Molar Entropy (Btu/lbmole-F) 5.111e+00  5.111e+00  3.222e+01             
+Heat Flow (Btu/hr)          -6.685e+03 -6.685e+03 0.000e-01              
+Liq VolFlow @Std Cond (USGPM) 1.999e-003 1.999e-003 0.0000                
+COMPOSITION                                                              
+                                                                         
+Overall Phase                                            Vapour Fraction 0.0000 
+                                                                         
+COMPONENTS MOLE FLOW MOLE FRAC MASS FLOW MASS FRAC LIQVOL FLOW LIQVOL FRAC 
+           (lbmole/hr)            (lb/hr)             (USGPM)            
+H2O       5.551e-002 1.0000    1.000     1.0000    2.001e-003 1.0000     
+Total     5.551e-002 1.0000    1.000     1.0000    2.001e-003 1.0000     
+Aqueous Phase                                            Phase Fraction 1.000 
+                                                                         
+COMPONENTS MOLE FLOW MOLE FRAC MASS FLOW MASS FRAC LIQVOL FLOW LIQVOL FRAC 
+           (lbmole/hr)            (lb/hr)             (USGPM)            
+H2O       5.551e-002 1.0000    1.000     1.0000    2.001e-003 1.0000     
+Total     5.551e-002 1.0000    1.000     1.0000    2.001e-003 1.0000     
+Vapour Phase                                             Phase Fraction 0.0000 
+                                                                         
+COMPONENTS MOLE FLOW MOLE FRAC MASS FLOW MASS FRAC LIQVOL FLOW LIQVOL FRAC 
+           (lbmole/hr)            (lb/hr)             (USGPM)            
+H2O       0.0000    1.0000    0.0000    1.0000    0.0000    1.0000       
+Total     0.0000    1.0000    0.0000    1.0000    0.0000    1.0000       
+K VALUE                                                                  
+                                                                         
+COMPONENTS             MIXED           LIGHT           HEAVY             
+H2O                    1.000           ---             1.000             
+UNIT OPERATIONS                                                          
+                                                                         
+FEED TO                 PRODUCT FROM            LOGICAL CONNECTION       
+Pump: P-100             Cooler: E-102                                    
+UTILITIES                                                                
+                                                                         
+( No utilities reference this stream )                                   
+PROCESS UTILITY                                                          
+                                                                         
+                                                                         
+
+
+-------------------------------------------------------------------------------
+All Unit Operations (Case (Main)+ Templates):
+-------------------------------------------------------------------------------
+Heater: E-100                                                            
+                                                                         
+                                                                         
+CONNECTIONS                                                              
+                                                                         
+Inlet Stream                                                             
+                                                                         
+STREAM NAME                 FROM UNIT OPERATION                          
+6                           P-100 Pump                                   
+Outlet Stream                                                            
+                                                                         
+STREAM NAME                 TO UNIT OPERATION                            
+1                           K-101 Expander                               
+Energy Stream                                                            
+                                                                         
+STREAM NAME                 FROM UNIT OPERATION                          
+q1                                                                       
+PARAMETERS                                                               
+                                                                         
+Pressure Drop: 0.0000 psi Duty: 1128 Btu/hr       Volume: 3.531 ft3       
+Function: Not Selected  Zones: 1                                         
+User Variables                                                           
+                                                                         
+RATING                                                                   
+                                                                         
+NOZZLE PARAMETERS                                                        
+                                                                         
+Base Elevation Relative to Ground Level 0.0000 ft                        
+                           6              1                              
+Diameter (ft)              0.1640         0.1640                         
+Elevation (Base) (ft)      0.0000         0.0000                         
+Elevation (Ground) (ft)    0.0000         0.0000                         
+PERFORMANCE PROFILES                                                     
+                                                                         
+Zone           Pressure      Temperature    Vapour Fraction Enthalpy       
+                (psia)        (F)                          (Btu/lbmole)  
+Inlet          600.00        193.66         0.0000        -120407.18     
+0              600.00        600.00         1.0000        -100093.88     
+PERFORMANCE TABLE                                                        
+                                                                         
+Overall Phase                                                            
+                                                                         
+Temperature       Pressure          Heat Flow         Enthalpy           
+ (F)               (psia)            (Btu/hr)          (Btu/lbmole)      
+193.66            600.00            0.00              -120407.18         
+304.96            600.00            112.76            -118375.85         
+412.06            600.00            225.51            -116344.52         
+486.20            600.00            338.27            -114313.19         
+486.20            600.00            451.03            -112281.86         
+486.20            600.00            563.79            -110250.53         
+486.20            600.00            676.54            -108219.20         
+486.20            600.00            789.30            -106187.87         
+486.20            600.00            902.06            -104156.54         
+486.21            600.00            1014.81           -102125.21         
+600.00            600.00            1127.57           -100093.88         
+Vapour Fraction         Vap Phase Mass Frac     Heat of Vap              
+                                                 (Btu/lbmole)            
+0.0000                  0.0000                  ---                      
+0.0000                  0.0000                  ---                      
+0.0000                  0.0000                  ---                      
+0.0404                  0.0404                  ---                      
+0.1944                  0.1944                  ---                      
+0.3484                  0.3484                  ---                      
+0.5024                  0.5024                  ---                      
+0.6564                  0.6564                  ---                      
+0.8104                  0.8104                  ---                      
+0.9644                  0.9644                  ---                      
+1.0000                  1.0000                  ---                      
+Vapour Phase                                                             
+                                                                         
+Mass Flow   Molecular Wt Density     Mass Sp Heat Viscosity   Thermal Cond 
+ (lb/hr)                 (lb/ft3)    (Btu/lb-F)  (cP)        (Btu/hr-ft-F) 
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+0.04        18.02       1.30        0.92        0.02        0.02         
+0.19        18.02       1.30        0.92        0.02        0.02         
+0.35        18.02       1.30        0.92        0.02        0.02         
+0.50        18.02       1.30        0.92        0.02        0.02         
+0.66        18.02       1.30        0.92        0.02        0.02         
+0.81        18.02       1.30        0.92        0.02        0.02         
+0.96        18.02       1.30        0.92        0.02        0.02         
+1.00        18.02       1.06        0.66        0.02        0.03         
+Std Gas Flow Z Factor    Pseudo Pc   Pseudo Tc   Pseudo Zc   Pseudo Omega 
+ (MMSCFD)                (psia)      (F)                                 
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+0.00        0.82        3208.23     705.47      0.26        0.34         
+0.00        0.82        3208.23     705.47      0.26        0.34         
+0.00        0.82        3208.23     705.47      0.26        0.34         
+0.00        0.82        3208.23     705.47      0.26        0.34         
+0.00        0.82        3208.23     705.47      0.26        0.34         
+0.00        0.82        3208.23     705.47      0.26        0.34         
+0.00        0.82        3208.23     705.47      0.26        0.34         
+0.00        0.90        3208.23     705.47      0.26        0.34         
+Light Liquid Phase                                                       
+                                                                         
+Mass Flow   Density     Mass Sp Heat Viscosity   Thermal Cond Surface Tens 
+ (lb/hr)     (lb/ft3)    (Btu/lb-F)  (cP)        (Btu/hr-ft-F)  (dyne/cm)  
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+Molecular Wt Sp Gravity  Pseudo Pc   Pseudo Tc   Pseudo Zc   Pseudo Omega 
+                         (psia)      (F)                                 
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+Heavy Liquid Phase                                                       
+                                                                         
+Mass Flow   Density     Mass Sp Heat Viscosity   Thermal Cond Surface Tens 
+ (lb/hr)     (lb/ft3)    (Btu/lb-F)  (cP)        (Btu/hr-ft-F)  (dyne/cm)  
+1.00        60.36       1.00        0.31        0.39        60.52        
+1.00        57.25       1.03        0.18        0.40        48.34        
+1.00        53.25       1.09        0.13        0.38        35.27        
+0.96        49.66       1.17        0.11        0.35        25.58        
+0.81        49.66       1.17        0.11        0.35        25.58        
+0.65        49.66       1.17        0.11        0.35        25.58        
+0.50        49.66       1.17        0.11        0.35        25.58        
+0.34        49.66       1.17        0.11        0.35        25.58        
+0.19        49.66       1.17        0.11        0.35        25.58        
+0.04        49.66       1.17        0.11        0.35        25.58        
+---         ---         ---         ---         ---         ---          
+Molecular Wt Sp Gravity  Pseudo Pc   Pseudo Tc   Pseudo Zc   Pseudo Omega 
+                         (psia)      (F)                                 
+18.02       0.97        3208.23     705.47      0.26        0.34         
+18.02       0.92        3208.23     705.47      0.26        0.34         
+18.02       0.85        3208.23     705.47      0.26        0.34         
+18.02       0.80        3208.23     705.47      0.26        0.34         
+18.02       0.80        3208.23     705.47      0.26        0.34         
+18.02       0.80        3208.23     705.47      0.26        0.34         
+18.02       0.80        3208.23     705.47      0.26        0.34         
+18.02       0.80        3208.23     705.47      0.26        0.34         
+18.02       0.80        3208.23     705.47      0.26        0.34         
+18.02       0.80        3208.23     705.47      0.26        0.34         
+---         ---         ---         ---         ---         ---          
+Mixed Liquid Phase                                                       
+                                                                         
+Mass Flow   Density     Mass Sp Heat Viscosity   Thermal Cond Surface Tens 
+ (lb/hr)     (lb/ft3)    (Btu/lb-F)  (cP)        (Btu/hr-ft-F)  (dyne/cm)  
+1.00        60.36       1.00        0.31        0.39        60.52        
+1.00        57.25       1.03        0.18        0.40        48.34        
+1.00        53.25       1.09        0.13        0.38        35.27        
+0.96        49.66       1.17        0.11        0.35        25.58        
+0.81        49.66       1.17        0.11        0.35        25.58        
+0.65        49.66       1.17        0.11        0.35        25.58        
+0.50        49.66       1.17        0.11        0.35        25.58        
+0.34        49.66       1.17        0.11        0.35        25.58        
+0.19        49.66       1.17        0.11        0.35        25.58        
+0.04        49.66       1.17        0.11        0.35        25.58        
+---         ---         ---         ---         ---         ---          
+Molecular Wt Sp Gravity  Pseudo Pc   Pseudo Tc   Pseudo Zc   Pseudo Omega 
+                         (psia)      (F)                                 
+18.02       0.97        3208.23     705.47      0.26        0.34         
+18.02       0.92        3208.23     705.47      0.26        0.34         
+18.02       0.85        3208.23     705.47      0.26        0.34         
+18.02       0.80        3208.23     705.47      0.26        0.34         
+18.02       0.80        3208.23     705.47      0.26        0.34         
+18.02       0.80        3208.23     705.47      0.26        0.34         
+18.02       0.80        3208.23     705.47      0.26        0.34         
+18.02       0.80        3208.23     705.47      0.26        0.34         
+18.02       0.80        3208.23     705.47      0.26        0.34         
+18.02       0.80        3208.23     705.47      0.26        0.34         
+---         ---         ---         ---         ---         ---          
+
+
+Heater: E-101                                                            
+                                                                         
+                                                                         
+CONNECTIONS                                                              
+                                                                         
+Inlet Stream                                                             
+                                                                         
+STREAM NAME                 FROM UNIT OPERATION                          
+2                           K-101 Expander                               
+Outlet Stream                                                            
+                                                                         
+STREAM NAME                 TO UNIT OPERATION                            
+3                           K-100 Expander                               
+Energy Stream                                                            
+                                                                         
+STREAM NAME                 FROM UNIT OPERATION                          
+q2                                                                       
+PARAMETERS                                                               
+                                                                         
+Pressure Drop: 0.0000 psi Duty: 134.9 Btu/hr      Volume: 3.531 ft3       
+Function: Not Selected  Zones: 1                                         
+User Variables                                                           
+                                                                         
+RATING                                                                   
+                                                                         
+NOZZLE PARAMETERS                                                        
+                                                                         
+Base Elevation Relative to Ground Level 0.0000 ft                        
+                           2              3                              
+Diameter (ft)              0.1640         0.1640                         
+Elevation (Base) (ft)      0.0000         0.0000                         
+Elevation (Ground) (ft)    0.0000         0.0000                         
+PERFORMANCE PROFILES                                                     
+                                                                         
+Zone           Pressure      Temperature    Vapour Fraction Enthalpy       
+                (psia)        (F)                          (Btu/lbmole)  
+Inlet          200.00        381.80         0.9875        -101941.85     
+0              200.00        600.00         1.0000        -99512.22      
+PERFORMANCE TABLE                                                        
+                                                                         
+Overall Phase                                                            
+                                                                         
+Temperature       Pressure          Heat Flow         Enthalpy           
+ (F)               (psia)            (Btu/hr)          (Btu/lbmole)      
+381.80            200.00            0.00              -101941.85         
+386.26            200.00            13.49             -101698.89         
+407.31            200.00            26.97             -101455.92         
+429.21            200.00            40.46             -101212.96         
+451.91            200.00            53.95             -100970.00         
+475.31            200.00            67.43             -100727.03         
+499.34            200.00            80.92             -100484.07         
+523.91            200.00            94.41             -100241.11         
+548.93            200.00            107.89            -99998.14          
+574.32            200.00            121.38            -99755.18          
+600.00            200.00            134.87            -99512.22          
+Vapour Fraction         Vap Phase Mass Frac     Heat of Vap              
+                                                 (Btu/lbmole)            
+0.9875                  0.9875                  ---                      
+1.0000                  1.0000                  ---                      
+1.0000                  1.0000                  ---                      
+1.0000                  1.0000                  ---                      
+1.0000                  1.0000                  ---                      
+1.0000                  1.0000                  ---                      
+1.0000                  1.0000                  ---                      
+1.0000                  1.0000                  ---                      
+1.0000                  1.0000                  ---                      
+1.0000                  1.0000                  ---                      
+1.0000                  1.0000                  ---                      
+Vapour Phase                                                             
+                                                                         
+Mass Flow   Molecular Wt Density     Mass Sp Heat Viscosity   Thermal Cond 
+ (lb/hr)                 (lb/ft3)    (Btu/lb-F)  (cP)        (Btu/hr-ft-F) 
+0.99        18.02       0.44        0.66        0.02        0.02         
+1.00        18.02       0.43        0.65        0.02        0.02         
+1.00        18.02       0.42        0.63        0.02        0.02         
+1.00        18.02       0.40        0.60        0.02        0.02         
+1.00        18.02       0.39        0.58        0.02        0.02         
+1.00        18.02       0.38        0.57        0.02        0.02         
+1.00        18.02       0.37        0.55        0.02        0.02         
+1.00        18.02       0.36        0.54        0.02        0.02         
+1.00        18.02       0.35        0.53        0.02        0.03         
+1.00        18.02       0.34        0.53        0.02        0.03         
+1.00        18.02       0.33        0.52        0.02        0.03         
+Std Gas Flow Z Factor    Pseudo Pc   Pseudo Tc   Pseudo Zc   Pseudo Omega 
+ (MMSCFD)                (psia)      (F)                                 
+0.00        0.91        3208.23     705.47      0.26        0.34         
+0.00        0.92        3208.23     705.47      0.26        0.34         
+0.00        0.93        3208.23     705.47      0.26        0.34         
+0.00        0.93        3208.23     705.47      0.26        0.34         
+0.00        0.94        3208.23     705.47      0.26        0.34         
+0.00        0.95        3208.23     705.47      0.26        0.34         
+0.00        0.95        3208.23     705.47      0.26        0.34         
+0.00        0.96        3208.23     705.47      0.26        0.34         
+0.00        0.96        3208.23     705.47      0.26        0.34         
+0.00        0.97        3208.23     705.47      0.26        0.34         
+0.00        0.97        3208.23     705.47      0.26        0.34         
+Light Liquid Phase                                                       
+                                                                         
+Mass Flow   Density     Mass Sp Heat Viscosity   Thermal Cond Surface Tens 
+ (lb/hr)     (lb/ft3)    (Btu/lb-F)  (cP)        (Btu/hr-ft-F)  (dyne/cm)  
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+Molecular Wt Sp Gravity  Pseudo Pc   Pseudo Tc   Pseudo Zc   Pseudo Omega 
+                         (psia)      (F)                                 
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+Heavy Liquid Phase                                                       
+                                                                         
+Mass Flow   Density     Mass Sp Heat Viscosity   Thermal Cond Surface Tens 
+ (lb/hr)     (lb/ft3)    (Btu/lb-F)  (cP)        (Btu/hr-ft-F)  (dyne/cm)  
+0.01        54.37       1.07        0.14        0.39        39.09        
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+Molecular Wt Sp Gravity  Pseudo Pc   Pseudo Tc   Pseudo Zc   Pseudo Omega 
+                         (psia)      (F)                                 
+18.02       0.87        3208.23     705.47      0.26        0.34         
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+Mixed Liquid Phase                                                       
+                                                                         
+Mass Flow   Density     Mass Sp Heat Viscosity   Thermal Cond Surface Tens 
+ (lb/hr)     (lb/ft3)    (Btu/lb-F)  (cP)        (Btu/hr-ft-F)  (dyne/cm)  
+0.01        54.37       1.07        0.14        0.39        39.09        
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+Molecular Wt Sp Gravity  Pseudo Pc   Pseudo Tc   Pseudo Zc   Pseudo Omega 
+                         (psia)      (F)                                 
+18.02       0.87        3208.23     705.47      0.26        0.34         
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+
+
+Expander: K-100                                                          
+                                                                         
+                                                                         
+CONNECTIONS                                                              
+                                                                         
+Inlet Stream                                                             
+                                                                         
+STREAM NAME                 FROM UNIT OPERATION                          
+3                           E-101 Heater                                 
+Outlet Stream                                                            
+                                                                         
+STREAM NAME                 TO UNIT OPERATION                            
+4                           E-102 Cooler                                 
+Energy Stream                                                            
+                                                                         
+STREAM NAME                 TO UNIT OPERATION                            
+wt2                                                                      
+PARAMETERS                                                               
+                                                                         
+Duty: 9.8843e-02 hp                 Speed: ---                           
+Adiabatic Eff.: 100.00              PolyTropic Eff.: 100.00              
+Adiabatic Head: 1.957e+005 ft       Polytropic Head: 1.957e+005 ft       
+Adiabatic Fluid Head: 1.957e+005 lbf-ft/lbm Polytropic Fluid Head: 1.957e+005 lbf-ft/lbm 
+Polytropic Exp. 1.221   Isentropic Exp. 1.221   Poly Head Factor 0.9602  
+User Variables                                                           
+                                                                         
+RATING                                                                   
+                                                                         
+Curves                                                                   
+                                                                         
+Expander Speed: ---    Efficiency:  Adiabatic    Curves Enabled: Yes     
+Curve Name                          Activate                             
+                                                                         
+                                    Speed:                               
+Flow                    Head                    Efficiency (%)           
+Nozzle Paramaters                                                        
+                                                                         
+Base Elevation Relative to Ground Level 0.0000 ft                        
+                           3              4                              
+Diameter (ft)              0.1640         0.1640                         
+Elevation (Base) (ft)      0.0000         0.0000                         
+Elevation (Ground) (ft)    0.0000         0.0000                         
+Inertia                                                                  
+                                                                         
+Rotational inertia (lb-ft2) 142.4 Radius of gyration (ft) 0.6562 Mass (lb) 330.7  Friction loss factor (lb-ft2/s) 0.1424 
+
+
+Expander: K-101                                                          
+                                                                         
+                                                                         
+CONNECTIONS                                                              
+                                                                         
+Inlet Stream                                                             
+                                                                         
+STREAM NAME                 FROM UNIT OPERATION                          
+1                           E-100 Heater                                 
+Outlet Stream                                                            
+                                                                         
+STREAM NAME                 TO UNIT OPERATION                            
+2                           E-101 Heater                                 
+Energy Stream                                                            
+                                                                         
+STREAM NAME                 TO UNIT OPERATION                            
+wt1                                                                      
+PARAMETERS                                                               
+                                                                         
+Duty: 4.0315e-02 hp                 Speed: ---                           
+Adiabatic Eff.: 100.00              PolyTropic Eff.: 100.00              
+Adiabatic Head: 7.982e+004 ft       Polytropic Head: 7.982e+004 ft       
+Adiabatic Fluid Head: 7.982e+004 lbf-ft/lbm Polytropic Fluid Head: 7.982e+004 lbf-ft/lbm 
+Polytropic Exp. 1.262   Isentropic Exp. 1.262   Poly Head Factor 0.9942  
+User Variables                                                           
+                                                                         
+RATING                                                                   
+                                                                         
+Curves                                                                   
+                                                                         
+Expander Speed: ---    Efficiency:  Adiabatic    Curves Enabled: Yes     
+Curve Name                          Activate                             
+                                                                         
+                                    Speed:                               
+Flow                    Head                    Efficiency (%)           
+Nozzle Paramaters                                                        
+                                                                         
+Base Elevation Relative to Ground Level 0.0000 ft                        
+                           1              2                              
+Diameter (ft)              0.1640         0.1640                         
+Elevation (Base) (ft)      0.0000         0.0000                         
+Elevation (Ground) (ft)    0.0000         0.0000                         
+Inertia                                                                  
+                                                                         
+Rotational inertia (lb-ft2) 142.4 Radius of gyration (ft) 0.6562 Mass (lb) 330.7  Friction loss factor (lb-ft2/s) 0.1424 
+
+
+Cooler: E-102                                                            
+                                                                         
+                                                                         
+CONNECTIONS                                                              
+                                                                         
+Inlet Stream                                                             
+                                                                         
+STREAM NAME                 FROM UNIT OPERATION                          
+4                           K-100 Expander                               
+Outlet Stream                                                            
+                                                                         
+STREAM NAME                 TO UNIT OPERATION                            
+5                           P-100 Pump                                   
+Energy Stream                                                            
+                                                                         
+STREAM NAME                 TO UNIT OPERATION                            
+Q-103                                                                    
+PARAMETERS                                                               
+                                                                         
+Pressure Drop: 0.0000 psi Duty: 910.2 Btu/hr      Volume: 3.531 ft3       
+Function: Not Selected  Zones: 1                                         
+User Variables                                                           
+                                                                         
+NOZZLE PARAMETERS                                                        
+                                                                         
+Base Elevation Relative to Ground Level 0.0000 ft                        
+                           4              5                              
+Diameter (ft)              0.1640         0.1640                         
+Elevation (Base) (ft)      0.0000         0.0000                         
+Elevation (Ground) (ft)    0.0000         0.0000                         
+PERFORMANCE PROFILES                                                     
+                                                                         
+Zone           Pressure      Temperature    Vapour Fraction Enthalpy       
+                (psia)        (F)                          (Btu/lbmole)  
+Inlet          10.00         193.21         0.9265        -104043.03     
+0              10.00         193.21         0.0000        -120439.82     
+PERFORMANCE TABLE                                                        
+                                                                         
+Overall Phase                                                            
+                                                                         
+Temperature       Pressure          Heat Flow         Enthalpy           
+ (F)               (psia)            (Btu/hr)          (Btu/lbmole)      
+193.21            10.00             0.00              -104043.03         
+193.21            10.00             -91.02            -105682.71         
+193.21            10.00             -182.03           -107322.39         
+193.21            10.00             -273.05           -108962.07         
+193.21            10.00             -364.07           -110601.75         
+193.21            10.00             -455.08           -112241.43         
+193.21            10.00             -546.10           -113881.10         
+193.21            10.00             -637.12           -115520.78         
+193.21            10.00             -728.14           -117160.46         
+193.21            10.00             -819.15           -118800.14         
+193.21            10.00             -910.17           -120439.82         
+Vapour Fraction         Vap Phase Mass Frac     Heat of Vap              
+                                                 (Btu/lbmole)            
+0.9265                  0.9265                  ---                      
+0.8339                  0.8339                  ---                      
+0.7412                  0.7412                  ---                      
+0.6486                  0.6486                  ---                      
+0.5559                  0.5559                  ---                      
+0.4633                  0.4633                  ---                      
+0.3706                  0.3706                  ---                      
+0.2780                  0.2780                  ---                      
+0.1853                  0.1853                  ---                      
+0.0926                  0.0926                  ---                      
+0.0000                  0.0000                  ---                      
+Vapour Phase                                                             
+                                                                         
+Mass Flow   Molecular Wt Density     Mass Sp Heat Viscosity   Thermal Cond 
+ (lb/hr)                 (lb/ft3)    (Btu/lb-F)  (cP)        (Btu/hr-ft-F) 
+0.93        18.02       0.03        0.48        0.01        0.01         
+0.83        18.02       0.03        0.48        0.01        0.01         
+0.74        18.02       0.03        0.48        0.01        0.01         
+0.65        18.02       0.03        0.48        0.01        0.01         
+0.56        18.02       0.03        0.48        0.01        0.01         
+0.46        18.02       0.03        0.48        0.01        0.01         
+0.37        18.02       0.03        0.48        0.01        0.01         
+0.28        18.02       0.03        0.48        0.01        0.01         
+0.19        18.02       0.03        0.48        0.01        0.01         
+0.09        18.02       0.03        0.48        0.01        0.01         
+---         ---         ---         ---         ---         ---          
+Std Gas Flow Z Factor    Pseudo Pc   Pseudo Tc   Pseudo Zc   Pseudo Omega 
+ (MMSCFD)                (psia)      (F)                                 
+0.00        0.99        3208.23     705.47      0.26        0.34         
+0.00        0.99        3208.23     705.47      0.26        0.34         
+0.00        0.99        3208.23     705.47      0.26        0.34         
+0.00        0.99        3208.23     705.47      0.26        0.34         
+0.00        0.99        3208.23     705.47      0.26        0.34         
+0.00        0.99        3208.23     705.47      0.26        0.34         
+0.00        0.99        3208.23     705.47      0.26        0.34         
+0.00        0.99        3208.23     705.47      0.26        0.34         
+0.00        0.99        3208.23     705.47      0.26        0.34         
+0.00        0.99        3208.23     705.47      0.26        0.34         
+---         ---         ---         ---         ---         ---          
+Light Liquid Phase                                                       
+                                                                         
+Mass Flow   Density     Mass Sp Heat Viscosity   Thermal Cond Surface Tens 
+ (lb/hr)     (lb/ft3)    (Btu/lb-F)  (cP)        (Btu/hr-ft-F)  (dyne/cm)  
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+Molecular Wt Sp Gravity  Pseudo Pc   Pseudo Tc   Pseudo Zc   Pseudo Omega 
+                         (psia)      (F)                                 
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+---         ---         ---         ---         ---         ---          
+Heavy Liquid Phase                                                       
+                                                                         
+Mass Flow   Density     Mass Sp Heat Viscosity   Thermal Cond Surface Tens 
+ (lb/hr)     (lb/ft3)    (Btu/lb-F)  (cP)        (Btu/hr-ft-F)  (dyne/cm)  
+0.07        60.25       1.00        0.31        0.39        60.57        
+0.17        60.25       1.00        0.31        0.39        60.57        
+0.26        60.25       1.00        0.31        0.39        60.57        
+0.35        60.25       1.00        0.31        0.39        60.57        
+0.44        60.25       1.00        0.31        0.39        60.57        
+0.54        60.25       1.00        0.31        0.39        60.57        
+0.63        60.25       1.00        0.31        0.39        60.57        
+0.72        60.25       1.00        0.31        0.39        60.57        
+0.81        60.25       1.00        0.31        0.39        60.57        
+0.91        60.25       1.00        0.31        0.39        60.57        
+1.00        60.25       1.00        0.31        0.39        60.57        
+Molecular Wt Sp Gravity  Pseudo Pc   Pseudo Tc   Pseudo Zc   Pseudo Omega 
+                         (psia)      (F)                                 
+18.02       0.97        3208.23     705.47      0.26        0.34         
+18.02       0.97        3208.23     705.47      0.26        0.34         
+18.02       0.97        3208.23     705.47      0.26        0.34         
+18.02       0.97        3208.23     705.47      0.26        0.34         
+18.02       0.97        3208.23     705.47      0.26        0.34         
+18.02       0.97        3208.23     705.47      0.26        0.34         
+18.02       0.97        3208.23     705.47      0.26        0.34         
+18.02       0.97        3208.23     705.47      0.26        0.34         
+18.02       0.97        3208.23     705.47      0.26        0.34         
+18.02       0.97        3208.23     705.47      0.26        0.34         
+18.02       0.97        3208.23     705.47      0.26        0.34         
+Mixed Liquid Phase                                                       
+                                                                         
+Mass Flow   Density     Mass Sp Heat Viscosity   Thermal Cond Surface Tens 
+ (lb/hr)     (lb/ft3)    (Btu/lb-F)  (cP)        (Btu/hr-ft-F)  (dyne/cm)  
+0.07        60.25       1.00        0.31        0.39        60.57        
+0.17        60.25       1.00        0.31        0.39        60.57        
+0.26        60.25       1.00        0.31        0.39        60.57        
+0.35        60.25       1.00        0.31        0.39        60.57        
+0.44        60.25       1.00        0.31        0.39        60.57        
+0.54        60.25       1.00        0.31        0.39        60.57        
+0.63        60.25       1.00        0.31        0.39        60.57        
+0.72        60.25       1.00        0.31        0.39        60.57        
+0.81        60.25       1.00        0.31        0.39        60.57        
+0.91        60.25       1.00        0.31        0.39        60.57        
+1.00        60.25       1.00        0.31        0.39        60.57        
+Molecular Wt Sp Gravity  Pseudo Pc   Pseudo Tc   Pseudo Zc   Pseudo Omega 
+                         (psia)      (F)                                 
+18.02       0.97        3208.23     705.47      0.26        0.34         
+18.02       0.97        3208.23     705.47      0.26        0.34         
+18.02       0.97        3208.23     705.47      0.26        0.34         
+18.02       0.97        3208.23     705.47      0.26        0.34         
+18.02       0.97        3208.23     705.47      0.26        0.34         
+18.02       0.97        3208.23     705.47      0.26        0.34         
+18.02       0.97        3208.23     705.47      0.26        0.34         
+18.02       0.97        3208.23     705.47      0.26        0.34         
+18.02       0.97        3208.23     705.47      0.26        0.34         
+18.02       0.97        3208.23     705.47      0.26        0.34         
+18.02       0.97        3208.23     705.47      0.26        0.34         
+
+
+Pump: P-100                                                              
+                                                                         
+                                                                         
+CONNECTIONS                                                              
+                                                                         
+Inlet Stream                                                             
+                                                                         
+Stream Name                 From Unit Operation                          
+5                           E-102 Cooler                                 
+Outlet Stream                                                            
+                                                                         
+Stream Name                 To Unit Operation                            
+6                           E-100 Heater                                 
+Energy Stream                                                            
+                                                                         
+Stream Name                 From Unit Operation                          
+wp                                                                       
+PARAMETERS                                                               
+                                                                         
+Adiabatic Efficiency (%): 100.00 Delta P: 590.0 psi Pressure Ratio: 60.00 Duty: 7.122e-004 hp 
+Multiphase Pump Not Active                                               
+CURVES                                                                   
+                                                                         
+Delta P: 590.0 psi                  Duty: 7.122e-004 hp                  
+Coefficient A: 0.0000 Coefficient B: 0.0000 Coefficient C: 0.0000 Coefficient D: 0.0000 Coefficient E: 0.0000 Coefficient F: 0.0000 
+Parameter Preferences Units for Head: m Flow Basis ActVolFlow Units for Flow: m3/h 
+User Variables                                                           
+                                                                         
+RATING                                                                   
+                                                                         
+Head Offset: 0.0000 ft              Efficiency Offset: 0.0000            
+Gas Fraction Curve Collection                                            
+                                                                         
+Gas Fraction Basis ---                                                   
+CC-0                                                                     
+Design GVF: 0.0000      Curve GVF: ---          Feed GVF: 0.0000         
+Characteristic Curves                                                    
+                                                                         
+                                    Speed:                               
+Flow                    Head                    Efficiency (%)           
+NPSH                                                                     
+                                                                         
+NPSH Required ---                   NPSH Required based on Turton Method 
+NPSH Available 1.649e-003 ft        Enable NPSH Curves: No               
+NPSH Required Parameters                                                 
+Suction Specific Speed ---          Units Type ---                       
+NPSH Curves                                                              
+                                    Speed:                               
+NPSH required                        Capacity                             
+Nozzle Paramaters                                                        
+                                                                         
+Base Elevation Relative to Ground Level 0.0000 ft                        
+                           5              6                              
+Diameter (ft)              0.1640         0.1640                         
+Elevation (Base) (ft)      0.0000         0.0000                         
+Elevation (Ground) (ft)    0.0000         0.0000                         
+Inertia                                                                  
+                                                                         
+Rotational inertia (lb-ft2) 11.87 Radius of gyration (ft) 0.3281 Mass (lb) 110.2 Friction loss factor (lb-ft2/s) 1.187 
+Design Parameters                                                        
+                                                                         
+Synchronous Speed 1800 rpm                                               
+Full Load Speed ---                                                      
+Full Load Torque ---                                                     
+Full Load Power ---                                                      
+Gear Ratio 1.000                                                         
+Motor Inertia 2.373e+004 lb-ft2                                          
+Motor Friction Factor 2.373 lb-ft2/s                                     
+Modelling Options (Dynamics)                                             
+Electric Brake Not Active           Gearing Not Active                   
+Start Up                                                                 
+                                                                         
+Design Flow Typical Operating Capacity 44.03 USGPM                       
+Design Speed ---                                                         
+Design Power ---                                                         
+PERFORMANCE                                                              
+                                                                         
+Results                                                                  
+                                                                         
+Total Head ---                      Velocity Head -2.636e-012 ft         
+Total Fluid Head ---                                                     
+Pressure Head 1410 ft               Delta P excluding Static Head Results --- 
+
+
+Set: SET-1                                                               
+                                                                         
+                                                                         
+Target                                                                   
+                                                                         
+OBJECT                              VARIABLE                             
+3                                   Pressure                             
+Source                                                                   
+                                                                         
+OBJECT                              VARIABLE                             
+2                                   Pressure                             
+Equation Parameters                                                      
+                                                                         
+MULTIPLIER                          OFFSET                               
+1.000                               0.0000 psi                           
+User Variables                                                           
+                                                                         
+
+
+Spreadsheet: SPRDSHT-1                                      Units Set: Safety EN 
+                                                                         
+                                                                         
+CONNECTIONS                                                              
+                                                                         
+Imported Variables                                                       
+                                                                         
+Cell Object                Variable Description              Value       
+A1   Energy Stream: wt1    Heat Flow                         102.6 Btu/hr 
+A2   Energy Stream: wt2    Heat Flow                         251.5 Btu/hr 
+A3   Energy Stream: wp     Heat Flow                         1.812 Btu/hr 
+A4   Energy Stream: q1     Heat Flow                         1128 Btu/hr 
+A5   Energy Stream: q2     Heat Flow                         134.9 Btu/hr 
+Exported Variables' Formula Results                                      
+                                                                         
+Cell Object                Variable Description              Value       
+PARAMETERS                                                               
+                                                                         
+Exportable Variables                                                     
+                                                                         
+Cell Visible Name          Variable Description   Variable Type Value      
+B1   B1                                           ---        0.2790      
+User Variables                                                           
+                                                                         
+FORMULAS                                                                 
+                                                                         
+Cell Formula                                                 Result      
+B1   =(A1+A2-A3)/(A4+A5)                                     0.2790      
+SPREADSHEET                                                              
+                                                                         
+   A                B                C                D                  
+1  102.6 Btu/hr     0.2790                                               
+2  251.5 Btu/hr                                                          
+3  1.812 Btu/hr                                                          
+4  1128 Btu/hr                                                           
+5  134.9 Btu/hr                                                          
+6                                                                        
+7                                                                        
+8                                                                        
+9                                                                        
+10                                                                       
+
+
+-------------------------------------------------------------------------------
+Aspen Technology Inc. Aspen HYSYS Version 12.1                            
